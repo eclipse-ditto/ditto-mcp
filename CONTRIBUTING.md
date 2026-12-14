@@ -84,7 +84,7 @@ SPDX-License-Identifier: EPL-2.0
 * Before merging, a pull request needs at least one approval after a code review.
 
 The general rules of the Eclipse Ditto project apply, see
-[Ditto's contribution guide](https://github.com/eclipse-ditto/ditto/blob/master/CONTRIBUTING.md).
+[Ditto's contribution guide](https://github.com/eclipse-ditto/ditto/blob/main/CONTRIBUTING.md).
 
 ### Generative AI
 
