@@ -1,19 +1,34 @@
 {
-  "name": "ditto-mcp-server",
+  "name": "@eclipse-ditto/ditto-mcp",
   "version": "0.1.0",
+  "description": "MCP (Model Context Protocol) server for Eclipse Ditto",
   "license": "EPL-2.0",
-  "private": true,
   "type": "module",
+  "mcpName": "io.github.eclipse-ditto/ditto-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eclipse-ditto/ditto-mcp.git"
+  },
+  "homepage": "https://github.com/eclipse-ditto/ditto-mcp#readme",
+  "files": [
+    "dist",
+    "openapi/ditto-api-2.yml",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md"
+  ],
   "engines": {
     "node": ">=22"
   },
   "bin": {
+    "ditto-mcp": "dist/bin/stdio.js",
     "ditto-mcp-stdio": "dist/bin/stdio.js",
     "ditto-mcp-http": "dist/bin/http.js",
     "ditto-mcp-ingest": "dist/bin/ingest.js"
   },
   "scripts": {
     "fetch-spec": "node scripts/fetch-ditto-spec.mjs",
+    "prepack": "npm run build",
     "prebuild": "npm run fetch-spec",
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
@@ -29,7 +44,6 @@
     "dev:ingest": "tsx src/bin/ingest.ts"
   },
   "dependencies": {
-    "@huggingface/transformers": "^3.8.1",
     "@modelcontextprotocol/sdk": "^1.29.0",
     "better-sqlite3": "^11.10.0",
     "express": "^4.21.2",
@@ -37,6 +51,9 @@
     "sqlite-vec": "^0.1.9",
     "yaml": "^2.9.0",
     "zod": "^3.23.8"
+  },
+  "optionalDependencies": {
+    "@huggingface/transformers": "^3.8.1"
   },
   "devDependencies": {
     "@testcontainers/postgresql": "^12.1.0",

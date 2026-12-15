@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.eclipse-ditto/ditto-mcp",
+  "description": "MCP server for Eclipse Ditto: search Ditto documentation and invoke Ditto HTTP APIs.",
+  "title": "Eclipse Ditto MCP",
+  "websiteUrl": "https://eclipse.dev/ditto",
+  "repository": {
+    "url": "https://github.com/eclipse-ditto/ditto-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@eclipse-ditto/ditto-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DITTO_MCP_CONFIG",
+          "description": "Optional path to a JSON configuration file",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
