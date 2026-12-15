@@ -594,11 +594,11 @@ All examples use placeholders (e.g., `REPLACE_ME`, `/path/to/...`) for secrets a
 - `better-sqlite3` — SQLite store
 - `pg` — Postgres client (pgvector store)
 - `sqlite-vec` — SQLite vector extension
-- `@huggingface/transformers` — ONNX embedding models
+- `@huggingface/transformers` — optional; ONNX embedding models (only needed for `vector` / `hybrid` search)
 - `yaml` — OpenAPI spec parsing
 
 ## Contributing, Security and License
 
-- Contributions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). This project follows the Eclipse Foundation [Community Code of Conduct](CODE_OF_CONDUCT.md).
+- Contributions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). This project follows the Eclipse Foundation [Community Code of Conduct](CODE_OF_CONDUCT.md) and [Communication Channel Guidelines](https://www.eclipse.org/org/documents/communication-channel-guidelines/).
 - Please report vulnerabilities through coordinated disclosure, as described in [SECURITY.md](SECURITY.md), not through public issues.
-- Eclipse Ditto MCP is part of the [Eclipse Ditto](https://eclipse.dev/ditto) project and is licensed under the [Eclipse Public License 2.0](LICENSE). See [NOTICE.md](NOTICE.md) for copyright, trademark and third-party information.
+- Eclipse Ditto MCP is part of the [Eclipse Ditto](https://eclipse.dev/ditto) project and is licensed under the [Eclipse Public License 2.0](LICENSE). See [NOTICE.md](NOTICE.md) for copyright, trademark and third-party information, and the Eclipse Foundation [Terms of Use](https://www.eclipse.org/legal/termsofuse.php) and [Privacy Policy](https://www.eclipse.org/legal/privacy.php).

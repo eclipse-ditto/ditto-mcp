@@ -56,6 +56,7 @@ RUN npm prune --omit=dev
 FROM ${NODE_IMAGE} AS runtime
 WORKDIR /app
 ENV NODE_ENV=production
+LABEL io.modelcontextprotocol.server.name="io.github.eclipse-ditto/ditto-mcp"
 
 # Same base/arch as builder -> copying node_modules keeps native bindings valid.
 COPY --from=builder /app/node_modules ./node_modules
